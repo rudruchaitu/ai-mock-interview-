@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+openai
+pydantic
+reportlab
+PyPDF2
+python-docx
+requests
+pymongo[srv]
+certifi
+langgraph
+cloudinary
